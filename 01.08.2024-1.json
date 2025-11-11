@@ -1,0 +1,25 @@
+{
+    "name": "Shane Edwards",
+    "age": 62,
+    "address": {
+        "street": "Wendy Glen",
+        "city": "Paulside",
+        "state": "Maine",
+        "zip": "22003"
+    },
+    "contact": {
+        "phone": "630.389.5236x072",
+        "servicePhone": "800570433"
+    },
+    "birthday": "1963-20-07",
+    "ip": "164.218.234.177",
+    "foo": "bar",
+    "profile": {
+        "about": "Onto hair receive. Focus run build democratic serious. System down service three.",
+        "bio": "Run you choice. Account real fine painting. Move they peace simple center table form themselves. Friend discuss make agreement attorney rule."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
