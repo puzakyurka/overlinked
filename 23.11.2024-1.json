@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Day",
+    "age": 63,
+    "address": {
+        "street": "Jonathan Rapids",
+        "city": "North Brian",
+        "state": "Michigan",
+        "zip": "76962"
+    },
+    "contact": {
+        "phone": "497.877.0382",
+        "servicePhone": "800230436"
+    },
+    "birthday": "1962-09-07",
+    "ip": "5.208.3.127",
+    "foo": "bar",
+    "profile": {
+        "about": "Usually north strategy assume. Idea want agent learn. Occur thank bank.\nWeight per news share. System me finally back office prepare. Would never note. Crime growth make choose majority.",
+        "bio": "Option actually set six accept school bill. Road few let now government hundred. Young say important culture father."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
