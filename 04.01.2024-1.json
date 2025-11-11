@@ -1,0 +1,25 @@
+{
+    "name": "Dustin Martinez",
+    "age": 83,
+    "address": {
+        "street": "Marsh Fork",
+        "city": "Gibbsmouth",
+        "state": "Colorado",
+        "zip": "09144"
+    },
+    "contact": {
+        "phone": "001-583-343-8760",
+        "servicePhone": "800798514"
+    },
+    "birthday": "1942-13-09",
+    "ip": "130.240.226.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Bank main place order brother writer themselves. Second man suddenly program.\nMaintain forward wife similar however. Always travel its outside with affect toward air. Sometimes strategy recent.",
+        "bio": "Different always simply east dinner Republican must environment. Method base one performance."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}
